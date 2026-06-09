@@ -1,3 +1,15 @@
 dist/
 .brainstorms/
 *.pem
+
+# --- Python (sv-verify / hdl tools) ---
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.coverage
+# Verilator / sim build artifacts (generated on the Linux side)
+obj_dir/
+*.vcd
+*.fst

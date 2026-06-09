@@ -1,0 +1,5 @@
+# Core orchestration. Pure Python — installs and tests on Windows, Linux, macOS.
+langgraph>=0.2
+
+# Dev / test
+pytest>=8.0

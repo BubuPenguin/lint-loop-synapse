@@ -1,0 +1,19 @@
+---
+name: sv-verify
+description: "SystemVerilog lint-repair + coverage automation (MVP: autonomous lint-fix loop on Verilator)"
+harness: claude
+tags: [hdl, systemverilog, verilator, testing, lint, coverage, automation]
+---
+
+# SV-Verify pathway. MVP installs the autonomous lint-repair loop (sv-lint-fix) plus the
+# reused autonomous outer loop (auto-research). Coverage-loop artifacts (sv-sim-run,
+# sv-coverage-parse, sv-gap-analyze, sv-test-gen, sv-coverage-gate, ...) are added per the
+# checkpoints in docs/sv-verify-implementation-plan.md.
+
+synapses:
+  skills:
+    - src/skills/optimization/auto-research
+  agents: []
+  protocols: []
+  tools:
+    - src/tools/hdl/sv-lint-fix

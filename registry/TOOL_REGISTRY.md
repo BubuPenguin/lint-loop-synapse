@@ -17,3 +17,4 @@ Schema: see [registry/README.md](README.md).
 | [mutation-runner](../src/tools/testing/mutation_runner/) | Generates AST mutants of a target function and runs the test suite per mutant to detect weak assertions | draft | test-generate |
 | [hypothesis-strategy-generator](../src/tools/testing/hypothesis_strategy_generator/) | Emits Hypothesis @given strategies from function type hints — for property-based test generation | draft | test-generate |
 | [boundary-classifier](../src/tools/testing/boundary_classifier/) | Classifies every function as boundary (runtime-exposed) or internal — directs where to apply boundary-style tests | draft | test-evaluate |
+| [sv-lint-fix](../src/tools/hdl/sv-lint-fix/) | LangGraph workflow that autonomously repairs SystemVerilog lint errors — lint → LLM-repair → re-lint loop with cycle detection, iteration budget, and fail-loudly escalation | draft | sv-verify |

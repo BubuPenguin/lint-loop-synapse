@@ -1,0 +1,5 @@
+# Only needed for the REAL repair node (make_anthropic_repair) + ANTHROPIC_API_KEY.
+# Not required to run the mock-based tests.
+-r requirements.txt
+langchain-anthropic>=0.2
+anthropic>=0.40
